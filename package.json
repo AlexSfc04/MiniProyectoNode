@@ -1,12 +1,13 @@
 {
   "name": "miniproyectonode",
   "version": "1.0.0",
-  "description": "",
+  "description": "CLI para consultar información de fútbol usando APIs públicas.",
+  "type": "module",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
-  "author": "",
+  "author": "Alejandro Amor Rico",
   "license": "ISC"
 }
